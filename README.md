@@ -1,2 +1,29 @@
-# Retail-Sales-Dashboard
-nteractive Power BI Retail Sales Dashboard developed during the Thiranex Internship to analyze sales performance, profit, revenue, and business insights using Power BI, DAX, and Power Query.
+Retail Sales Dashboard | Power BI
+Project Overview
+
+The dashboard helps analyze retail sales performance by providing insights into revenue, profit, product categories, regional sales, and customer purchasing trends. It enables users to make data-driven decisions through an intuitive and interactive interface.
+
+🚀 Features
+Interactive dashboard with slicers and filters
+Sales performance analysis
+Revenue and profit tracking
+Category-wise sales analysis
+Regional sales insights
+KPI cards for key business metrics
+Dynamic visualizations
+User-friendly dashboard layout
+🛠️ Tools & Technologies
+Microsoft Power BI
+Power Query
+DAX (Data Analysis Expressions)
+Data Modeling
+Data Visualization
+📊 Dashboard Insights
+Total Sales
+Total Profit
+Total Orders
+Sales by Region
+Sales by Category
+Monthly Sales Trend
+Top Performing Products
+Business KPIs
